@@ -1,0 +1,34 @@
+/* 英文版專用：只修正英文排版需要的地方，其餘完全沿用 site.css */
+
+/* 區塊說明文字：寬度與標題同寬，左右對齊 */
+.sec-head .lead { max-width: none; }
+@media (min-width: 761px) {
+  .sec-head .lead { text-align: justify; hyphens: auto; }
+}
+
+/* Physics + AI = Physics AI：標題齊上、說明縮小，每張固定兩行 */
+@media (min-width: 761px) {
+  .eq-item { justify-content: flex-start; }
+  .eq-item p { font-size: clamp(14px, 1.2vw, 17px); }
+  .eq-item p br { display: inline; }
+  .eq-item .ck { display: inline-block; white-space: nowrap; }
+}
+
+/* 下一個案例：每行完整片語，不在中間斷開 */
+#cases .card-cta .card-title { white-space: normal; }
+@media (min-width: 761px) {
+  #cases .card-cta .card-desc .ck { display: inline-block; white-space: nowrap; }
+}
+
+@media (max-width: 760px) {
+  #applications .tcard-title,
+  #technology .compare tbody th,
+  .contact .ft-info h2 { white-space: normal; }
+  #technology .compare tbody th { width: 64px; }
+  .contact .ft-info h2 { font-size: 20px; }
+  #technology .ck, #technology .flow .ck, #cases .card-cta .card-desc .ck { display: inline; white-space: normal; }
+  #technology .flow br { display: none; }
+}
+@media (max-width: 480px) {
+  .vm-card .vm-text em { white-space: normal; }
+}

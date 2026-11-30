@@ -83,21 +83,17 @@
   <rect x="24.5" y="420.5" width="751" height="159" rx="8" fill="#FFFFFF" stroke="#E2E3E6"/>
   <circle cx="118" cy="470" r="21" fill="#000000"/>
   <text x="118" y="478" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="20" font-weight="700" fill="#fff">1</text>
-  <text x="118" y="525" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="24" font-weight="700" fill="#000000">裝置連網</text>
-  <text x="118" y="556" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" letter-spacing="1" fill="#58595B">CONNECT</text>
+  <text x="118" y="535" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="24" font-weight="700" fill="#000000">裝置連網</text>
   <path d="M158 470 H266" stroke="#B9BBC0" stroke-width="2" fill="none"/>
   <circle cx="306" cy="470" r="21" fill="#000000"/>
   <text x="306" y="478" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="20" font-weight="700" fill="#fff">2</text>
-  <text x="306" y="525" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="24" font-weight="700" fill="#000000">數據上雲</text>
-  <text x="306" y="556" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" letter-spacing="1" fill="#58595B">CLOUD</text>
+  <text x="306" y="535" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="24" font-weight="700" fill="#000000">數據上雲</text>
   <path d="M346 470 H454" stroke="#B9BBC0" stroke-width="2" fill="none"/>
   <circle cx="494" cy="470" r="21" fill="#000000"/>
   <text x="494" y="478" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="20" font-weight="700" fill="#fff">3</text>
-  <text x="494" y="525" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="24" font-weight="700" fill="#000000">物理 AI 分析</text>
-  <text x="494" y="556" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" letter-spacing="1" fill="#58595B">PHYSICS AI</text>
+  <text x="494" y="535" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="24" font-weight="700" fill="#000000">物理 AI 分析</text>
   <path d="M534 470 H642" stroke="#B9BBC0" stroke-width="2" fill="none"/>
   <circle cx="682" cy="470" r="21" fill="#FF4F00"/>
   <text x="682" y="478" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="20" font-weight="700" fill="#fff">4</text>
-  <text x="682" y="525" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="24" font-weight="700" fill="#000000">儀表板與告警</text>
-  <text x="682" y="556" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="16" letter-spacing="1" fill="#58595B">DASHBOARD</text>
+  <text x="682" y="535" text-anchor="middle" font-family="'Noto Sans TC','PingFang TC','Microsoft JhengHei',sans-serif" font-size="24" font-weight="700" fill="#000000">儀表板與告警</text>
 </svg>
